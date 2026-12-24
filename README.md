@@ -22,3 +22,6 @@ Bu proje, **BLI 1117 Programlama Temelleri** dersi kapsamında C# konsol uygulam
 - **Enes Kahriman:** Proje kurulumu, ana algoritma ve kod geliştirme
 - **Baver Ergin:** Dokümantasyon ve özellik planlama
 - **Yuşa Emirhan Avcı:** Fork/PR testleri ve kurulum rehberi
+
+## Katkı ve İletişim
+Bu proje BLI 1117 Programlama Temelleri dersi kapsamında ekipçe geliştirilmiştir.
