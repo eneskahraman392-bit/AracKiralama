@@ -31,6 +31,6 @@ Bu proje BLI 1117 Programlama Temelleri dersi kapsamında ekipçe geliştirilmi�
 - Araç kiralama ve iade işlemleri
 - Filo takip yöntemi
 
-##Kurulum ve Çalıştırma
+## Kurulum ve Çalıştırma
 - Depoyu klonlayın: 'git clone https://githup.com/eneskahriman392-bit/AracKiralama.git'
 - Proje klasöründe 'dotnet run' komutu ile çalıştırın (veya Visual Studio'da '.sln' dosyasını açıp başlatın).
