@@ -17,3 +17,8 @@ Bu proje, **BLI 1117 Programlama Temelleri** dersi kapsamında C# konsol uygulam
 - **1. Üye (Depo Sahibi):** Enes Kahriman (`@eneskahraman392-bit`)
 - **2. Üye:** Baver Ergin (`@BaverErgnn`)
 - **3. Üye :** Yuşa Emirhan Avcı (`@emirrhanavcii`)
+
+## Görev Dağılımı
+- **Enes Kahriman:** Proje kurulumu, ana algoritma ve kod geliştirme
+- **Baver Ergin:** Dokümantasyon ve özellik planlama
+- **Yuşa Emirhan Avcı:** Fork/PR testleri ve kurulum rehberi
