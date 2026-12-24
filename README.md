@@ -25,3 +25,8 @@ Bu proje, **BLI 1117 Programlama Temelleri** dersi kapsamında C# konsol uygulam
 
 ## Katkı ve İletişim
 Bu proje BLI 1117 Programlama Temelleri dersi kapsamında ekipçe geliştirilmiştir.
+
+## Temel Özellikler 
+- Araç listeleme ve durum görüntüleme
+- Araç kiralama ve iade işlemleri
+- Filo takip yöntemi
